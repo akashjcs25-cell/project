@@ -1,0 +1,118 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8fafc;
+    color: #1e293b;
+    padding: 40px 80px;
+}
+
+/* Navbar */
+a {
+    text-decoration: none;
+    margin-right: 25px;
+    font-weight: 600;
+    color: #1e293b;
+    position: relative;
+}
+
+a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background: #3b82f6;
+    transition: 0.3s;
+}
+
+a:hover::after {
+    width: 100%;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 80px 0;
+}
+
+.hero-text h1 {
+    font-size: 52px;
+    font-weight: 700;
+}
+
+.hero-text p {
+    margin-top: 10px;
+    font-size: 20px;
+    color: #64748b;
+}
+
+.hero-image img {
+    width: 260px;
+    height: 260px;       /* Make height equal to width */
+    object-fit: cover;   /* Prevent stretching */
+    border-radius: 50%;  /* Perfect circle */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+
+/* Section Titles */
+h2 {
+    margin: 50px 0 20px;
+    font-size: 28px;
+    color: #3b82f6;
+}
+
+/* Paragraph */
+p {
+    margin-bottom: 15px;
+    max-width: 700px;
+}
+
+/* Buttons redesigned as cards */
+button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: white;
+    border: 1px solid #e2e8f0;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+    font-size: 15px;
+}
+
+button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    border-color: #3b82f6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding: 30px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image {
+        margin-top: 30px;
+    }
+}
